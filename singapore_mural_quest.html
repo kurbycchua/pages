@@ -369,13 +369,22 @@
       align-items: center;
       justify-content: space-between;
       gap: 8px;
-      margin-bottom: 6px;
+      margin-bottom: 4px;
+    }
+
+    .seal-kicker {
+      font-size: 0.68rem;
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #DC2626;
     }
 
     .seal-title {
-      margin: 0;
-      font-size: 0.94rem;
+      margin: 0 0 6px;
+      font-size: 1rem;
       font-weight: 900;
+      line-height: 1.25;
       color: #991B1B;
     }
 
@@ -636,6 +645,9 @@
       margin-bottom: 14px;
     }
 
+    /* Let a \n in a mural name start a new line */
+    .tile-name, .sheet-title { white-space: pre-line; }
+
     /* Extra sub-pin links (e.g. Goat Family) */
     .subpins {
       display: flex;
@@ -887,9 +899,10 @@
     <!-- Bonus Side Quest: Yip Yew Chong's Red Seals -->
     <section class="seal-card" aria-label="Bonus Side Quest: Yip Yew Chong's Red Seals">
       <div class="seal-header">
-        <h2 class="seal-title">🟥 Bonus Side Quest: Yip Yew Chong's Red Seals</h2>
+        <span class="seal-kicker">Bonus Side Quest</span>
         <span id="seal-pill" class="seal-pill">0 / 3</span>
       </div>
+      <h2 class="seal-title">Yip Yew Chong’s Red Seals</h2>
       <p class="seal-desc">
         Local artist Yip Yew Chong hides his signature and a tiny red Chinese seal near the corners of his murals. Tap a circle each time you spot one!
       </p>
@@ -1052,14 +1065,14 @@
       // Row 3 — Afternoon: Chinatown
       {
         id: 7, row: 2, area: 'Chinatown', emoji: '🌺',
-        name: 'Samsui Women (Welcome To Our World)', address: '5 Banda St',
+        name: 'Samsui Women', address: '5 Banda St',
         mapUrl: 'https://maps.app.goo.gl/JCyW69iegnuRMiNX9',
         spot: 'Famous folded red headdresses and the Lee Kuan Yew & Kwa Geok Choo orchids painted along the staircase.',
         photo: 'Frame a group shot along the colourful heritage staircase.'
       },
       {
         id: 8, row: 2, area: 'Chinatown', emoji: '🥋',
-        name: 'Bruce Lee (SG50 Mural)', address: 'Chinatown Complex (335 Smith St)',
+        name: 'Bruce Lee\n(SG50 Mural)', address: 'Chinatown Complex (335 Smith St)',
         mapUrl: 'https://maps.app.goo.gl/SFZZhczyQhBZCdcj8',
         spot: 'Bruce Lee holding a spiky durian and shouting "Shiok!".',
         photo: "Recreate Bruce Lee's best kung-fu pose right beside him."
